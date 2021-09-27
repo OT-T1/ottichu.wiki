@@ -1,2 +1,7 @@
-- [스크럼 210927_MON](https://kdt-gitlab.elice.io/002-part3-ottservice/team1/sample-project/-/wikis/%EC%8A%A4%ED%81%AC%EB%9F%BC_210927_MON)
-- [프로젝트 기획서](https://kdt-gitlab.elice.io/002-part3-ottservice/team1/sample-project/-/wikis/%ED%94%84%EB%A1%9C%EC%A0%9D%ED%8A%B8-%EA%B8%B0%ED%9A%8D%EC%84%9C)
+# 기획서
+- [[프로젝트 기획서|프로젝트 기획서]]
+# Scrum
+- [[스크럼 210927_MON|스크럼_210927_MON]]
+# 오피스아워
+- [[오피스아워_210927_MON|오피스아워_210927_MON]]
+
