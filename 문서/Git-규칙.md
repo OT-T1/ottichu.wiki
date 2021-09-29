@@ -10,4 +10,4 @@
 | chore:          | package, build 수정 | 
 
 # 브랜치 컨벤션
-`feature/#12` 와 같이 issue에 번호를 기준으로 만듭니다.
+`[#12]feat: 내용` 와 같이 issue에 번호를 기준으로 만듭니다.
