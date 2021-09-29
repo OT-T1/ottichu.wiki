@@ -12,3 +12,6 @@
 - [[210929_WED|오피스아워/210929_WED]]
 # 문서
 - [[Architecture Design|문서/Architecture Design]]
+- [[Branch 관리 방법|문서/Branch 관리 방법]]
+- [[데이터 구조|문서/데이터 구조]]
+- [[데이터를 수집한 방법|데이터를 수집한 방법]]
