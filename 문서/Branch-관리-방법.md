@@ -4,7 +4,7 @@
 반드시 전에 테스트를 통해 서비스되기에 문제가 없어야 한다.
 
 ### sprint
-현재 스프린트 기간에 만든 기능들을 Merge하고 Test하는 공간.
+현재 스프린트 기간에 만든 기능들을 Merge하고 Test하는 공간. `backend` + `frontend` 브랜치를 병합한다.   
 여기서 Merge conflict 및 `master`브랜치로 보내기 전 테스트를 거친다.
 
 ### backend
