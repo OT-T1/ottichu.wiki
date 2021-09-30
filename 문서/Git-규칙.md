@@ -9,5 +9,4 @@
 | test:           | 테스트 코드 수정 |
 | chore:          | package, build 수정 | 
 
-# 브랜치 컨벤션
 `[#12]feat: 내용` 와 같이 issue에 번호를 기준으로 만듭니다.
