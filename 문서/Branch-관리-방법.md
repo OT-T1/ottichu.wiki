@@ -18,5 +18,5 @@ frontend의 개발을 merge하는 브랜치
 
 ## Other Branch
 
-#### feature/~~~
+#### feature/#{이슈 번호}
 기능을 나누는 브랜치. 로컬에서 관리 후, (backend or frontend)브랜치로 머지한다. 깃에 푸쉬할 필요가 없는 브랜치
