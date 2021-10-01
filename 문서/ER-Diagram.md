@@ -1,6 +1,6 @@
 <details>
 <summary>v2</summary>
-![image](uploads/4167d251a82ca31e0946733c3c91753d/image.png)
+![image](uploads/2ed23a4d397d033f86c5d0ff0b36748f/image.png)
 
 ## contents
 
@@ -12,6 +12,7 @@
 - country (국가)
 - category (카테고리)   
 - genre (장르) ex) 호러|스릴러|공포
+- run_time (콘텐츠의 러닝 타임)
 - rating (평점)
 - is_netflix, is_tving, is_wavve, is_watcha, is_coopang (제공되는 ott서비스)
 
