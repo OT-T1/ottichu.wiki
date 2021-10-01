@@ -16,7 +16,7 @@
 - [[211001_FRI|스크럼/211001_FRI]]
 # 문서
 - [[Architecture Design|문서/Architecture Design]]
-- [[Branch 관리 방법|문서/Branch 관리 방법 및 구조]
+- [[Branch 관리 방법|문서/Branch 관리 방법 및 구조]]
 - [[데이터 구조|문서/데이터 구조]]
 - [[데이터를 수집한 방법|문서/데이터를 수집한 방법]]
 - [[Git 규칙|문서/Git 규칙]]
