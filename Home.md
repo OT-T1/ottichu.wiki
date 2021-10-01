@@ -1,5 +1,12 @@
 # 기획서
 - [[프로젝트 기획서|프로젝트 기획서]]
+# 문서
+- [[Architecture Design|문서/Architecture Design]]
+- [[Branch 관리 방법|문서/Branch 관리 방법 및 구조]]
+- [[ER Diagram|문서/ER Diagram]]
+- [[Git 규칙|문서/Git 규칙]]
+- [[데이터 구조|문서/데이터 구조]]
+- [[데이터를 수집한 방법|문서/데이터를 수집한 방법]]
 # 회의록
 - [[210927_MON|회의록/210927_MON]]
 # Scrum
@@ -14,10 +21,3 @@
 - [[210929_WED|오피스아워/210929_WED]]
 - [[210930_THU|오피스아워/210930_THU]]
 - [[211001_FRI|오피스아워/211001_FRI]]
-# 문서
-- [[Architecture Design|문서/Architecture Design]]
-- [[Branch 관리 방법|문서/Branch 관리 방법 및 구조]]
-- [[ER Diagram|문서/ER Diagram]]
-- [[Git 규칙|문서/Git 규칙]]
-- [[데이터 구조|문서/데이터 구조]]
-- [[데이터를 수집한 방법|문서/데이터를 수집한 방법]]
