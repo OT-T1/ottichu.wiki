@@ -14,7 +14,17 @@ backend의 개발을 merge하는 브랜치
 frontend의 개발을 merge하는 브랜치
 
 ### data
-데이터 처리 및 DB에 보내는 과정을 담는 브랜치
+데이터 처리 및 DB에 보내는 과정을 담는 브랜치  
+<details>
+<summary>Tree Structure</summary>
+data<br/>
+|---feature: 기능관련 코드들을 위한 디렉토리<br/>
+|　|--analysis: 데이터 분석<br/>
+|　|--crawling: 크롤링<br/>
+|--data: 분석 및 결과 데이터들을 위한 디렉토리<br/>
+|　|--analysis: 데이터 분석 및 결과 데이터<br/>
+|　|--crawling: 크롤러로 수집한 데이터셋<br/>
+</details>
 
 ## Other Branch
 
