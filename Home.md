@@ -1,10 +1,11 @@
 # 기획서
 - [[프로젝트 기획서|프로젝트 기획서]]
 # 문서
+- [[API Spec|문서/API 명세서]]
 - [[Architecture Design|문서/Architecture Design]]
+- [[Git 규칙|문서/Git 규칙]]
 - [[Branch 관리 방법 및 구조|문서/Branch 관리 방법 및 구조]]
 - [[ER Diagram|문서/ER Diagram]]
-- [[Git 규칙|문서/Git 규칙]]
 - [[데이터 구조|문서/데이터 구조]]
 - [[데이터를 수집한 방법|문서/데이터를 수집한 방법]]
 # 회의록
