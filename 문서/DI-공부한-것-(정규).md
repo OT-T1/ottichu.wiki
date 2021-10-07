@@ -95,10 +95,9 @@ public class UserServiceImpl implements UserService {
     private UserRepository userRepository; 
     private MemberService memberService; 
     @Autowired 
-    public UserServiceImpl(UserRepository userRepository, 
-														MemberService memberService) { 
+    public UserServiceImpl(UserRepository userRepository, MemberService memberService) { 
         this.userRepository = userRepository; 
-				this.memberService = memberService; 
+	this.memberService = memberService; 
     } 
 }
 ```
@@ -115,10 +114,9 @@ public class UserServiceImpl implements UserService {
     private UserRepository userRepository; 
     private MemberService memberService; 
 
-    public UserServiceImpl(UserRepository userRepository, 
-														MemberService memberService) { 
+    public UserServiceImpl(UserRepository userRepository, MemberService memberService) { 
         this.userRepository = userRepository; 
-				this.memberService = memberService; 
+	this.memberService = memberService; 
     } 
 }
 ```
@@ -158,9 +156,9 @@ public class UserServiceImpl implements UserService {
 ```java
 @Service 
 public class UserServiceImpl implements UserService { 
-		@Autowired
+    @Autowired
     private UserRepository userRepository; 
-		@Autowired
+    @Autowired
     private MemberService memberService; 
 }
 ```
