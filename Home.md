@@ -1,7 +1,7 @@
 # 기획서
 - [[프로젝트 기획서|프로젝트 기획서]]
 # 문서
-- [[API Spec|문서/API 명세서]]
+- [[API Spec|API 명세서]]
 - [[Architecture Design|문서/Architecture Design]]
 - [[Git 규칙|문서/Git 규칙]]
 - [[Branch 관리 방법 및 구조|문서/Branch 관리 방법 및 구조]]
